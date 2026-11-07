@@ -1,6 +1,6 @@
 {
   "name": "next-web",
-  "version": "0.2.5",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
@@ -9,8 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@armoyu/core": "^1.2.3",
-    "@armoyu/ui": "^1.2.6",
+    "@armoyu/core": "^1.2.4",
+    "@armoyu/ui": "^1.2.8",
     "lucide-react": "^1.7.0",
     "next": "^16.1.7",
     "plyr": "^3.8.4",
