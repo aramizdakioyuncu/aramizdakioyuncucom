@@ -6,7 +6,8 @@
     "dev": "next dev --webpack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsx --test src/components/games/gamesApi.test.ts src/app/api/call-config/route.test.ts 'src/app/api/proxy/[...path]/route.test.ts'"
   },
   "dependencies": {
     "@armoyu/core": "^1.2.4",
@@ -27,6 +28,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.1.7",
     "tailwindcss": "^4",
+    "tsx": "^4.23.18",
     "typescript": "^5"
   },
   "optionalDependencies": {
